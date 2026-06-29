@@ -1,0 +1,13 @@
+Month,Product,Segment,Sales,Profit,Customers
+Jan,A,Enterprise,120,35,240
+Feb,A,Enterprise,135,42,260
+Mar,B,Consumer,128,38,250
+Apr,B,Consumer,145,46,280
+May,C,SMB,160,52,310
+Jun,C,SMB,175,60,330
+Jul,D,Partner,185,66,350
+Aug,D,Partner,178,61,340
+Sep,A,Enterprise,192,70,370
+Oct,B,Consumer,205,76,390
+Nov,C,SMB,220,84,420
+Dec,D,Partner,240,95,460
